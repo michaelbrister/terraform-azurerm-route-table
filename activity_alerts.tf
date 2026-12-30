@@ -1,5 +1,5 @@
 module "activity_alert" {
-  source              = "git::https://github.com/michaelbrister/tf-module-azurerm-monitor-activity-log-alert.git?ref=v0.1.0"
+  source              = "git::https://github.com/michaelbrister/terraform-azurerm-monitor-activity-log-alert.git?ref=v0.1.0"
   for_each            = var.monitoring.enabled ? var.monitoring.activity_alerts : {}
   workload            = var.workload
   environment         = var.environment

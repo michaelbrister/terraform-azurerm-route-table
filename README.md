@@ -10,7 +10,7 @@ Place the calling root beside this module, configure AzureRM there and replace t
 
 ```hcl
 module "route_table" {
-  source              = "../tf-module-azurerm-route-table"
+  source              = "../terraform-azurerm-route-table"
   workload            = "orders"
   environment         = "dev"
   resource_group_name = "rg-orders"
@@ -22,7 +22,7 @@ module "route_table" {
 
 Terraform downloads these monitoring modules from GitHub at v0.1.0 during initialization.
 
-- `tf-module-azurerm-monitor-activity-log-alert`
+- `terraform-azurerm-monitor-activity-log-alert`
 
 Run `make test` for offline checks, `make test-integration` for mocked provider plans and example validation, and `make check` for formatting, validation, TFLint, Trivy, documentation and tests. Refresh documentation with `make docs`. No live deployment is required.
 
@@ -44,7 +44,7 @@ Run `make test` for offline checks, `make test-integration` for mocked provider 
 
 | Name | Source | Version |
 | ---- | ------ | ------- |
-| <a name="module_activity_alert"></a> [activity\_alert](#module\_activity\_alert) | git::https://github.com/michaelbrister/tf-module-azurerm-monitor-activity-log-alert.git | v0.1.0 |
+| <a name="module_activity_alert"></a> [activity\_alert](#module\_activity\_alert) | git::https://github.com/michaelbrister/terraform-azurerm-monitor-activity-log-alert.git | v0.1.0 |
 
 ## Resources
 

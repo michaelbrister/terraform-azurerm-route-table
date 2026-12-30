@@ -1,4 +1,4 @@
-module github.com/michaelbrister/tf-module-azurerm-route-table/test
+module github.com/michaelbrister/terraform-azurerm-route-table/test
 
 go 1.26.0
 
